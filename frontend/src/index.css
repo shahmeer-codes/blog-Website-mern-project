@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: var(--color-blue-600);
+}
+
+/* Enable class-based dark mode for Tailwind v4 */
+@variant dark (&:where(.dark, .dark *));
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+body {
+  @apply antialiased transition-colors duration-300;
+}
